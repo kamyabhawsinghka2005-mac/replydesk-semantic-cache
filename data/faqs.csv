@@ -1,0 +1,31 @@
+id,question,answer
+refund_time,How long does a refund take to reach my account?,"After we issue your refund, allow 5–7 business days for it to appear in your account."
+return_window,How many days do I have to return an item?,Request a return within 14 days of delivery for items marked returnable.
+start_return,How do I request a return online?,"Open Orders, select the item, choose Return item, and pick a pickup slot."
+track_order,How do I track my shipment?,Open Orders and select Track shipment for the latest courier update.
+cancel_order,How do I cancel an order before it ships?,"Open Orders, select the order, and choose Cancel order before dispatch."
+delivery_fee,How much does standard delivery cost?,Standard delivery costs ₹49 for orders below ₹499 and is free from ₹499.
+delivery_time,How long does standard delivery take?,Standard delivery usually takes 3–6 business days after dispatch.
+service_area,How can I check if you deliver to my PIN code?,Enter your six-digit PIN code on the product page to check delivery availability.
+change_address,Can I change my shipping address after placing an order?,"Before packing begins, select Edit address under Orders. After packing begins, contact support."
+cod,Do you offer cash on delivery?,"Cash on delivery is available for eligible PIN codes and orders up to ₹3,000. Checkout shows eligibility."
+upi,Can I pay with UPI?,Yes. Select UPI at checkout and approve the request in your payment app.
+invoice,Where can I download my order invoice?,"After dispatch, open the order details and choose Download invoice."
+gift_wrap,Can you gift wrap my order?,Choose Gift wrap at checkout on eligible products for ₹30 per item.
+apply_coupon,How do I apply a discount code?,Enter your code in the coupon field in the cart and select Apply before paying.
+stack_coupons,Can I use two coupons on one order?,You can use one coupon per order.
+reset_password,How do I reset a forgotten password?,Choose Forgot password on the sign-in screen and follow the link sent to your registered email.
+delete_account,How can I delete my account?,"Go to Account settings, select Delete account, and confirm using the email verification link."
+unsubscribe,How do I unsubscribe from marketing emails?,Select Unsubscribe at the bottom of a promotional email.
+size_chart,Where can I find the clothing size chart?,Select Size guide beside the size selector on the clothing product page.
+restock_alert,How do I get notified when an item is back in stock?,Choose Notify me on the sold-out item and enter your email.
+exchange_size,Can I exchange clothing for a different size?,"For eligible clothing, choose Exchange under Orders within 14 days of delivery and select an available size."
+damaged_item,What should I do if my item arrives damaged?,"Within 48 hours of delivery, select Report damage under Orders and attach photos of the item and packaging."
+missing_item,What should I do if an item is missing from the box?,"Check for separate shipments under Orders. If all shipments show delivered, select Report missing item within 48 hours."
+wrong_item,What should I do if I receive the wrong product?,Select Wrong item received under Orders within 48 hours and upload a photo of the product label.
+pickup_packing,How should I pack a return for pickup?,"Put the item, tags, and accessories in the original packaging and seal it for the courier."
+wishlist,How do I save a product to my wishlist?,Sign in and tap the heart on the product page to save it to Wishlist.
+support_hours,What are your customer support hours?,Our support team is available daily from 9 am to 6 pm India Standard Time.
+international,Do you ship outside India?,We currently deliver only within India.
+gift_card_balance,How do I check my gift card balance?,"Open Account, select Gift cards, and enter the card code to view the remaining balance."
+guest_checkout,Can I place an order without creating an account?,Choose Continue as guest at checkout and provide an email for order updates.

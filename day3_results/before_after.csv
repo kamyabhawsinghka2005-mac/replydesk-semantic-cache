@@ -1,0 +1,101 @@
+question,expected,before_ms,before_calls,before_prediction,before_tokens,after_ms,after_calls,after_prediction,after_tokens
+When should I see the refund in my bank account?,refund_time,4577.098,1,none,171,22.75,0,refund_time,0
+Refund kab milega mere account mein?,refund_time,5170.004,1,none,163,4632.381,1,none,163
+What is the deadline for returning something I bought?,return_window,4683.462,1,none,170,4389.576,1,none,170
+Delivery ke kitne din tak return kar sakta hoon?,return_window,4543.394,1,none,168,4214.722,1,none,168
+Where on the website can I start a return?,start_return,5103.221,1,none,166,7925.643,1,none,166
+Online return request kaise daalun?,start_return,13066.822,1,none,210,23.974,0,start_return,0
+Where can I check my package's progress?,track_order,5696.071,1,none,164,4988.172,1,none,164
+Mera parcel kaise track karu?,track_order,3962.808,1,none,144,4232.817,1,none,144
+Can I call off a purchase that hasn't shipped yet?,cancel_order,4477.45,1,none,166,4286.311,1,none,166
+Dispatch se pehle order cancel kaise karun?,cancel_order,3375.423,1,none,162,3690.026,1,none,162
+What are the shipping charges for standard orders?,delivery_fee,3982.907,1,none,162,4438.527,1,none,162
+Standard delivery ka charge kitna hai?,delivery_fee,3474.293,1,none,168,48.109,0,delivery_fee,0
+What's the usual transit time with standard shipping?,delivery_time,3230.438,1,none,155,2986.554,1,none,155
+Normal shipping mein kitne din lagte hain?,delivery_time,3469.406,1,none,180,3672.472,1,none,180
+Is there a way to check whether my postcode is covered?,service_area,4469.603,1,none,187,4001.348,1,none,187
+Mere pincode pe delivery hogi kaise pata chalega?,service_area,3473.111,1,none,174,3320.917,1,none,174
+I just ordered. Where can I update the delivery address?,change_address,3592.494,1,none,177,3645.572,1,none,177
+"Order kar diya, ab shipping address change kaise karu?",change_address,3772.305,1,none,160,3062.944,1,none,160
+Can I pay cash when my package arrives?,cod,5681.065,1,none,170,4901.424,1,none,170
+Parcel aane par cash payment chalega kya?,cod,4888.757,1,none,181,5060.963,1,none,181
+Do you accept payments through UPI apps?,upi,4387.353,1,none,176,16.675,0,upi,0
+UPI se payment kar sakti hoon?,upi,4291.294,1,none,180,3823.426,1,none,180
+How can I get a PDF bill for my purchase?,invoice,4269.627,1,none,183,3991.181,1,none,183
+Order ka invoice kahan se download karu?,invoice,3111.771,1,none,157,3302.337,1,none,157
+Can you wrap a purchase as a present?,gift_wrap,3178.709,1,none,165,3071.444,1,none,165
+Gift packing ka option hai kya?,gift_wrap,4380.556,1,none,200,4400.473,1,none,200
+Where do I type my promo code?,apply_coupon,3518.021,1,none,169,3540.455,1,none,169
+Discount coupon code kidhar daalu?,apply_coupon,2919.56,1,none,155,2948.087,1,none,155
+Is combining multiple promo codes allowed?,stack_coupons,2739.583,1,none,145,2787.664,1,none,145
+Ek hi order pe do coupons laga sakta hoon?,stack_coupons,3094.454,1,none,163,3097.785,1,none,163
+I forgot my login password. How do I set a new one?,reset_password,3393.058,1,none,172,14.448,0,reset_password,0
+"Password bhool gaya, reset kaise karu?",reset_password,5192.871,1,none,216,5218.317,1,none,216
+Where can I permanently close my customer account?,delete_account,5426.341,1,none,209,5129.733,1,none,209
+"Mujhe apna account permanently delete karna hai, kaise?",delete_account,5274.196,1,none,212,6843.382,1,none,212
+How can I stop receiving promotional newsletters?,unsubscribe,2906.86,1,none,150,2805.649,1,none,150
+Promotional emails band kaise karu?,unsubscribe,2836.728,1,none,150,2848.154,1,none,150
+Where are the garment measurements listed?,size_chart,2931.822,1,none,152,14.001,0,size_chart,0
+Kapdon ka size chart kidhar milega?,size_chart,3047.888,1,none,161,3083.665,1,none,161
+Can I sign up for an alert when a product becomes available again?,restock_alert,3309.01,1,none,175,3324.0,1,none,175
+Stock wapas aane pe notification kaise milega?,restock_alert,8009.228,1,none,218,5278.813,1,none,218
+Can I swap a shirt I bought for a larger size?,exchange_size,3581.739,1,none,166,3887.517,1,none,166
+"Shirt ka size chhota hai, size exchange kaise hoga?",exchange_size,3938.322,1,none,165,3776.012,1,none,165
+My purchase arrived broken. How do I report it?,damaged_item,4386.661,1,none,191,4338.361,1,none,191
+"Product damaged aaya hai, complaint kaise karu?",damaged_item,5920.604,1,none,228,5984.85,1,none,228
+The box arrived but one product wasn't inside. What do I do?,missing_item,4624.254,1,none,204,4602.737,1,none,204
+"Box mein ek item missing hai, kya karun?",missing_item,4389.288,1,none,196,4455.093,1,none,196
+You sent a different product from the one I ordered. How can I fix this?,wrong_item,5231.311,1,none,202,5134.992,1,none,202
+"Galat product deliver hua hai, ab kya karu?",wrong_item,3567.517,1,none,179,3589.24,1,none,179
+How do I package an item for the return courier?,pickup_packing,4088.397,1,none,181,3954.318,1,none,181
+Return pickup ke liye product kaise pack karu?,pickup_packing,3263.688,1,none,161,3294.851,1,none,161
+Where do I click to keep an item in my favorites?,wishlist,4326.125,1,none,192,4311.717,1,none,192
+Wishlist mein product save kaise karte hain?,wishlist,3916.623,1,none,182,4004.734,1,none,182
+At what times is your help team available?,support_hours,3257.495,1,none,160,3207.587,1,none,160
+Customer support kitne baje tak khula hai?,support_hours,3323.033,1,none,162,3257.026,1,none,162
+Can you deliver purchases overseas?,international,3169.259,1,none,157,3193.453,1,none,157
+India ke bahar shipping karte ho?,international,2991.753,1,none,149,3073.255,1,none,149
+Where can I see how much credit remains on my gift card?,gift_card_balance,3960.988,1,none,185,18.216,0,gift_card_balance,0
+Gift card mein kitna balance bacha hai kaise dekhu?,gift_card_balance,3374.545,1,none,168,3405.648,1,none,168
+Do I need to register before buying something?,guest_checkout,3344.046,1,none,167,3417.398,1,none,167
+Bina account banaye checkout ho sakta hai?,guest_checkout,3449.068,1,none,171,3861.296,1,none,171
+Will the refund go to my card or my wallet?,none,3425.733,1,none,170,3382.082,1,none,170
+COD refund ke liye bank details kahan du?,none,3728.004,1,none,178,3565.392,1,none,178
+Can I reschedule my return pickup?,none,4291.283,1,none,170,3492.244,1,none,170
+Are earrings eligible for returns?,none,3606.524,1,none,171,3573.536,1,none,171
+Can someone else collect my parcel?,none,3661.166,1,none,178,3607.75,1,none,178
+Do you deliver on Sundays?,none,3044.175,1,none,150,3000.136,1,none,150
+Can I pay extra for same-day delivery?,none,3416.241,1,none,168,3472.366,1,none,168
+"Mujhe express shipping chahiye, kaise select karu?",none,4189.0,1,none,182,4195.801,1,none,182
+Can you deliver to a post office box?,none,3428.179,1,none,168,3422.767,1,none,168
+Where can I change my billing address?,none,3837.461,1,none,173,3716.393,1,none,173
+Can I cancel only one item in a bundle?,none,3353.59,1,none,167,3372.252,1,none,167
+Which credit cards do you accept?,none,4036.02,1,none,182,3968.301,1,none,182
+Kya EMI available hai?,none,3051.693,1,none,150,2999.503,1,none,150
+My UPI payment was deducted twice. How do I dispute it?,none,5128.662,1,none,221,6924.666,1,none,221
+How do I add a GST number to my invoice?,none,5167.727,1,none,209,4943.724,1,none,209
+Can you include a handwritten gift message?,none,2859.882,1,none,161,2923.517,1,none,161
+Can I hide the price on a gift receipt?,none,3205.659,1,none,179,3170.834,1,none,179
+"Mera coupon expire ho gaya, renew hoga?",none,2749.828,1,none,155,2747.522,1,none,155
+Can you apply yesterday's sale price today?,none,2885.277,1,none,163,2916.512,1,none,163
+How do I change my registered email address?,none,4297.683,1,none,197,4230.985,1,none,197
+"Mera OTP nahi aaya, kya karu?",none,2747.687,1,none,151,2733.108,1,none,151
+How do I sign out of all devices?,none,2866.307,1,none,156,2803.939,1,none,156
+Can I opt out of SMS alerts?,none,2778.841,1,none,154,2734.079,1,none,154
+Are the cotton shirts machine washable?,none,3640.695,1,none,165,2923.33,1,none,165
+Does this jacket contain wool?,none,3425.45,1,none,154,3413.662,1,none,154
+Will you match another store's price?,none,3614.732,1,none,156,3583.089,1,none,156
+Can I reserve stock before paying?,none,1557.266,1,none,164,1381.02,1,none,164
+Can I exchange a product for another colour?,none,2014.215,1,none,166,1408.169,1,none,166
+Does this blender come with a warranty?,none,1475.348,1,none,172,1467.272,1,none,172
+Can I buy a replacement blender lid?,none,1519.118,1,none,174,1481.991,1,none,174
+Product recall notices kahan milenge?,none,1484.868,1,none,172,1493.132,1,none,172
+How do I review a product?,none,1823.15,1,none,181,1803.346,1,none,181
+Can other people see my wishlist?,none,1451.212,1,none,157,1461.315,1,none,157
+How do I reach support by phone?,none,1784.557,1,none,170,1770.11,1,none,170
+Kya store pickup available hai?,none,1464.205,1,none,159,1541.431,1,none,159
+Can I pay in US dollars?,none,1532.9,1,none,168,1742.816,1,none,168
+When does my gift card expire?,none,1767.642,1,none,175,1734.482,1,none,175
+Can gift card credit be transferred to a friend?,none,1753.69,1,none,181,1935.697,1,none,181
+Can I merge two customer accounts?,none,1494.04,1,none,158,1499.148,1,none,158
+Do you offer a student discount?,none,1542.711,1,none,163,1500.114,1,none,163

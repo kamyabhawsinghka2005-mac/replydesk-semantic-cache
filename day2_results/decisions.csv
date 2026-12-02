@@ -1,0 +1,501 @@
+threshold,question,expected,predicted,reason,similarity,lookup_ms
+0.75,When should I see the refund in my bank account?,refund_time,refund_time,match,0.80611,12.778
+0.75,Refund kab milega mere account mein?,refund_time,none,below_threshold,0.39278,12.822
+0.75,What is the deadline for returning something I bought?,return_window,none,below_threshold,0.74306,11.963
+0.75,Delivery ke kitne din tak return kar sakta hoon?,return_window,none,below_threshold,0.55369,13.277
+0.75,Where on the website can I start a return?,start_return,none,below_threshold,0.7302,11.514
+0.75,Online return request kaise daalun?,start_return,start_return,match,0.82859,11.892
+0.75,Where can I check my package's progress?,track_order,none,below_threshold,0.39321,11.576
+0.75,Mera parcel kaise track karu?,track_order,none,below_threshold,0.60661,11.103
+0.75,Can I call off a purchase that hasn't shipped yet?,cancel_order,none,below_threshold,0.56169,12.283
+0.75,Dispatch se pehle order cancel kaise karun?,cancel_order,none,below_threshold,0.73689,11.264
+0.75,What are the shipping charges for standard orders?,delivery_fee,none,below_threshold,0.71268,10.326
+0.75,Standard delivery ka charge kitna hai?,delivery_fee,delivery_fee,match,0.7554,10.9
+0.75,What's the usual transit time with standard shipping?,delivery_time,none,below_threshold,0.5365,10.956
+0.75,Normal shipping mein kitne din lagte hain?,delivery_time,none,below_threshold,0.48876,10.752
+0.75,Is there a way to check whether my postcode is covered?,service_area,none,below_threshold,0.58677,11.885
+0.75,Mere pincode pe delivery hogi kaise pata chalega?,service_area,none,below_threshold,0.57843,11.312
+0.75,I just ordered. Where can I update the delivery address?,change_address,none,below_threshold,0.67735,11.716
+0.75,"Order kar diya, ab shipping address change kaise karu?",change_address,none,below_threshold,0.66386,11.164
+0.75,Can I pay cash when my package arrives?,cod,none,below_threshold,0.64691,10.2
+0.75,Parcel aane par cash payment chalega kya?,cod,none,below_threshold,0.61958,11.657
+0.75,Do you accept payments through UPI apps?,upi,upi,match,0.79291,11.128
+0.75,UPI se payment kar sakti hoon?,upi,none,below_threshold,0.72764,10.387
+0.75,How can I get a PDF bill for my purchase?,invoice,none,below_threshold,0.3482,11.178
+0.75,Order ka invoice kahan se download karu?,invoice,none,below_threshold,0.65527,10.43
+0.75,Can you wrap a purchase as a present?,gift_wrap,none,below_threshold,0.64045,10.713
+0.75,Gift packing ka option hai kya?,gift_wrap,none,below_threshold,0.49997,10.798
+0.75,Where do I type my promo code?,apply_coupon,none,below_threshold,0.42233,10.627
+0.75,Discount coupon code kidhar daalu?,apply_coupon,none,below_threshold,0.37489,11.391
+0.75,Is combining multiple promo codes allowed?,stack_coupons,none,below_threshold,0.43253,11.14
+0.75,Ek hi order pe do coupons laga sakta hoon?,stack_coupons,none,below_threshold,0.6854,11.678
+0.75,I forgot my login password. How do I set a new one?,reset_password,reset_password,match,0.83168,11.875
+0.75,"Password bhool gaya, reset kaise karu?",reset_password,none,below_threshold,0.73583,11.5
+0.75,Where can I permanently close my customer account?,delete_account,none,below_threshold,0.62472,11.14
+0.75,"Mujhe apna account permanently delete karna hai, kaise?",delete_account,none,below_threshold,0.61207,11.776
+0.75,How can I stop receiving promotional newsletters?,unsubscribe,none,below_threshold,0.67433,11.451
+0.75,Promotional emails band kaise karu?,unsubscribe,none,below_threshold,0.42524,10.957
+0.75,Where are the garment measurements listed?,size_chart,size_chart,match,0.77689,11.305
+0.75,Kapdon ka size chart kidhar milega?,size_chart,none,below_threshold,0.32299,10.532
+0.75,Can I sign up for an alert when a product becomes available again?,restock_alert,none,below_threshold,0.55516,12.244
+0.75,Stock wapas aane pe notification kaise milega?,restock_alert,none,below_threshold,0.48496,11.612
+0.75,Can I swap a shirt I bought for a larger size?,exchange_size,none,below_threshold,0.68389,11.92
+0.75,"Shirt ka size chhota hai, size exchange kaise hoga?",exchange_size,none,below_threshold,0.41275,11.478
+0.75,My purchase arrived broken. How do I report it?,damaged_item,none,below_threshold,0.57116,11.351
+0.75,"Product damaged aaya hai, complaint kaise karu?",damaged_item,none,below_threshold,0.55438,11.055
+0.75,The box arrived but one product wasn't inside. What do I do?,missing_item,none,below_threshold,0.70704,11.684
+0.75,"Box mein ek item missing hai, kya karun?",missing_item,none,below_threshold,0.4991,10.84
+0.75,You sent a different product from the one I ordered. How can I fix this?,wrong_item,none,below_threshold,0.61978,12.149
+0.75,"Galat product deliver hua hai, ab kya karu?",wrong_item,none,below_threshold,0.25981,10.886
+0.75,How do I package an item for the return courier?,pickup_packing,none,below_threshold,0.58857,11.303
+0.75,Return pickup ke liye product kaise pack karu?,pickup_packing,none,below_threshold,0.67538,10.998
+0.75,Where do I click to keep an item in my favorites?,wishlist,none,below_threshold,0.58669,11.292
+0.75,Wishlist mein product save kaise karte hain?,wishlist,none,below_threshold,0.49237,10.797
+0.75,At what times is your help team available?,support_hours,none,below_threshold,0.51105,12.162
+0.75,Customer support kitne baje tak khula hai?,support_hours,none,below_threshold,0.52569,10.624
+0.75,Can you deliver purchases overseas?,international,none,below_threshold,0.59796,10.181
+0.75,India ke bahar shipping karte ho?,international,none,below_threshold,0.61229,10.504
+0.75,Where can I see how much credit remains on my gift card?,gift_card_balance,gift_card_balance,match,0.76344,11.265
+0.75,Gift card mein kitna balance bacha hai kaise dekhu?,gift_card_balance,none,below_threshold,0.46832,11.275
+0.75,Do I need to register before buying something?,guest_checkout,none,below_threshold,0.41137,11.619
+0.75,Bina account banaye checkout ho sakta hai?,guest_checkout,none,below_threshold,0.66179,11.843
+0.75,Will the refund go to my card or my wallet?,none,none,below_threshold,0.71998,11.527
+0.75,COD refund ke liye bank details kahan du?,none,none,below_threshold,0.5982,10.985
+0.75,Can I reschedule my return pickup?,none,none,below_threshold,0.72095,10.636
+0.75,Are earrings eligible for returns?,none,none,below_threshold,0.34127,10.988
+0.75,Can someone else collect my parcel?,none,none,below_threshold,0.50756,10.266
+0.75,Do you deliver on Sundays?,none,none,below_threshold,0.49671,10.263
+0.75,Can I pay extra for same-day delivery?,none,none,below_threshold,0.60018,10.474
+0.75,"Mujhe express shipping chahiye, kaise select karu?",none,none,below_threshold,0.46248,10.886
+0.75,Can you deliver to a post office box?,none,none,below_threshold,0.58013,10.315
+0.75,Where can I change my billing address?,none,none,below_threshold,0.5485,10.113
+0.75,Can I cancel only one item in a bundle?,none,none,below_threshold,0.49661,11.277
+0.75,Which credit cards do you accept?,none,none,below_threshold,0.45836,10.135
+0.75,Kya EMI available hai?,none,none,below_threshold,0.30823,10.327
+0.75,My UPI payment was deducted twice. How do I dispute it?,none,none,below_threshold,0.67655,11.627
+0.75,How do I add a GST number to my invoice?,none,none,below_threshold,0.37556,11.303
+0.75,Can you include a handwritten gift message?,none,none,below_threshold,0.47064,11.23
+0.75,Can I hide the price on a gift receipt?,none,none,below_threshold,0.51639,11.142
+0.75,"Mera coupon expire ho gaya, renew hoga?",none,none,below_threshold,0.50381,11.005
+0.75,Can you apply yesterday's sale price today?,none,none,below_threshold,0.42417,10.857
+0.75,How do I change my registered email address?,none,none,below_threshold,0.5345,10.336
+0.75,"Mera OTP nahi aaya, kya karu?",none,none,below_threshold,0.16991,11.256
+0.75,How do I sign out of all devices?,none,none,below_threshold,0.40762,10.667
+0.75,Can I opt out of SMS alerts?,none,none,below_threshold,0.48584,10.5
+0.75,Are the cotton shirts machine washable?,none,none,below_threshold,0.40633,11.268
+0.75,Does this jacket contain wool?,none,none,below_threshold,0.38668,10.602
+0.75,Will you match another store's price?,none,none,below_threshold,0.37779,11.287
+0.75,Can I reserve stock before paying?,none,none,below_threshold,0.53645,10.138
+0.75,Can I exchange a product for another colour?,none,none,below_threshold,0.4433,10.614
+0.75,Does this blender come with a warranty?,none,none,below_threshold,0.33013,10.72
+0.75,Can I buy a replacement blender lid?,none,none,below_threshold,0.29708,10.912
+0.75,Product recall notices kahan milenge?,none,none,below_threshold,0.48117,11.088
+0.75,How do I review a product?,none,none,below_threshold,0.52137,9.917
+0.75,Can other people see my wishlist?,none,none,below_threshold,0.55082,10.371
+0.75,How do I reach support by phone?,none,none,below_threshold,0.40378,10.487
+0.75,Kya store pickup available hai?,none,none,below_threshold,0.50481,9.728
+0.75,Can I pay in US dollars?,none,none,below_threshold,0.49064,10.434
+0.75,When does my gift card expire?,none,none,below_threshold,0.64196,10.277
+0.75,Can gift card credit be transferred to a friend?,none,none,below_threshold,0.46833,10.65
+0.75,Can I merge two customer accounts?,none,none,below_threshold,0.44552,10.116
+0.75,Do you offer a student discount?,none,none,below_threshold,0.53724,9.984
+0.8,When should I see the refund in my bank account?,refund_time,refund_time,match,0.80611,10.868
+0.8,Refund kab milega mere account mein?,refund_time,none,below_threshold,0.39278,11.403
+0.8,What is the deadline for returning something I bought?,return_window,none,below_threshold,0.74306,9.926
+0.8,Delivery ke kitne din tak return kar sakta hoon?,return_window,none,below_threshold,0.55369,10.235
+0.8,Where on the website can I start a return?,start_return,none,below_threshold,0.7302,9.735
+0.8,Online return request kaise daalun?,start_return,start_return,match,0.82859,9.781
+0.8,Where can I check my package's progress?,track_order,none,below_threshold,0.39321,9.857
+0.8,Mera parcel kaise track karu?,track_order,none,below_threshold,0.60661,9.385
+0.8,Can I call off a purchase that hasn't shipped yet?,cancel_order,none,below_threshold,0.56169,10.397
+0.8,Dispatch se pehle order cancel kaise karun?,cancel_order,none,below_threshold,0.73689,10.956
+0.8,What are the shipping charges for standard orders?,delivery_fee,none,below_threshold,0.71268,10.083
+0.8,Standard delivery ka charge kitna hai?,delivery_fee,none,below_threshold,0.7554,10.316
+0.8,What's the usual transit time with standard shipping?,delivery_time,none,below_threshold,0.5365,10.751
+0.8,Normal shipping mein kitne din lagte hain?,delivery_time,none,below_threshold,0.48876,10.431
+0.8,Is there a way to check whether my postcode is covered?,service_area,none,below_threshold,0.58677,11.26
+0.8,Mere pincode pe delivery hogi kaise pata chalega?,service_area,none,below_threshold,0.57843,10.902
+0.8,I just ordered. Where can I update the delivery address?,change_address,none,below_threshold,0.67735,11.031
+0.8,"Order kar diya, ab shipping address change kaise karu?",change_address,none,below_threshold,0.66386,10.377
+0.8,Can I pay cash when my package arrives?,cod,none,below_threshold,0.64691,10.336
+0.8,Parcel aane par cash payment chalega kya?,cod,none,below_threshold,0.61958,10.184
+0.8,Do you accept payments through UPI apps?,upi,none,below_threshold,0.79291,10.207
+0.8,UPI se payment kar sakti hoon?,upi,none,below_threshold,0.72764,10.218
+0.8,How can I get a PDF bill for my purchase?,invoice,none,below_threshold,0.3482,10.154
+0.8,Order ka invoice kahan se download karu?,invoice,none,below_threshold,0.65527,10.283
+0.8,Can you wrap a purchase as a present?,gift_wrap,none,below_threshold,0.64045,10.355
+0.8,Gift packing ka option hai kya?,gift_wrap,none,below_threshold,0.49997,9.852
+0.8,Where do I type my promo code?,apply_coupon,none,below_threshold,0.42233,10.05
+0.8,Discount coupon code kidhar daalu?,apply_coupon,none,below_threshold,0.37489,10.144
+0.8,Is combining multiple promo codes allowed?,stack_coupons,none,below_threshold,0.43253,10.265
+0.8,Ek hi order pe do coupons laga sakta hoon?,stack_coupons,none,below_threshold,0.6854,10.366
+0.8,I forgot my login password. How do I set a new one?,reset_password,reset_password,match,0.83168,10.57
+0.8,"Password bhool gaya, reset kaise karu?",reset_password,none,below_threshold,0.73583,10.336
+0.8,Where can I permanently close my customer account?,delete_account,none,below_threshold,0.62472,10.009
+0.8,"Mujhe apna account permanently delete karna hai, kaise?",delete_account,none,below_threshold,0.61207,10.56
+0.8,How can I stop receiving promotional newsletters?,unsubscribe,none,below_threshold,0.67433,9.967
+0.8,Promotional emails band kaise karu?,unsubscribe,none,below_threshold,0.42524,10.238
+0.8,Where are the garment measurements listed?,size_chart,none,below_threshold,0.77689,10.009
+0.8,Kapdon ka size chart kidhar milega?,size_chart,none,below_threshold,0.32299,10.027
+0.8,Can I sign up for an alert when a product becomes available again?,restock_alert,none,below_threshold,0.55516,10.683
+0.8,Stock wapas aane pe notification kaise milega?,restock_alert,none,below_threshold,0.48496,10.199
+0.8,Can I swap a shirt I bought for a larger size?,exchange_size,none,below_threshold,0.68389,10.754
+0.8,"Shirt ka size chhota hai, size exchange kaise hoga?",exchange_size,none,below_threshold,0.41275,10.259
+0.8,My purchase arrived broken. How do I report it?,damaged_item,none,below_threshold,0.57116,10.406
+0.8,"Product damaged aaya hai, complaint kaise karu?",damaged_item,none,below_threshold,0.55438,10.205
+0.8,The box arrived but one product wasn't inside. What do I do?,missing_item,none,below_threshold,0.70704,10.649
+0.8,"Box mein ek item missing hai, kya karun?",missing_item,none,below_threshold,0.4991,10.526
+0.8,You sent a different product from the one I ordered. How can I fix this?,wrong_item,none,below_threshold,0.61978,10.691
+0.8,"Galat product deliver hua hai, ab kya karu?",wrong_item,none,below_threshold,0.25981,10.436
+0.8,How do I package an item for the return courier?,pickup_packing,none,below_threshold,0.58857,10.364
+0.8,Return pickup ke liye product kaise pack karu?,pickup_packing,none,below_threshold,0.67538,10.431
+0.8,Where do I click to keep an item in my favorites?,wishlist,none,below_threshold,0.58669,10.541
+0.8,Wishlist mein product save kaise karte hain?,wishlist,none,below_threshold,0.49237,10.059
+0.8,At what times is your help team available?,support_hours,none,below_threshold,0.51105,10.212
+0.8,Customer support kitne baje tak khula hai?,support_hours,none,below_threshold,0.52569,10.166
+0.8,Can you deliver purchases overseas?,international,none,below_threshold,0.59796,10.375
+0.8,India ke bahar shipping karte ho?,international,none,below_threshold,0.61229,9.734
+0.8,Where can I see how much credit remains on my gift card?,gift_card_balance,none,below_threshold,0.76344,10.307
+0.8,Gift card mein kitna balance bacha hai kaise dekhu?,gift_card_balance,none,below_threshold,0.46832,10.73
+0.8,Do I need to register before buying something?,guest_checkout,none,below_threshold,0.41137,10.013
+0.8,Bina account banaye checkout ho sakta hai?,guest_checkout,none,below_threshold,0.66179,10.378
+0.8,Will the refund go to my card or my wallet?,none,none,below_threshold,0.71998,10.352
+0.8,COD refund ke liye bank details kahan du?,none,none,below_threshold,0.5982,10.152
+0.8,Can I reschedule my return pickup?,none,none,below_threshold,0.72095,10.257
+0.8,Are earrings eligible for returns?,none,none,below_threshold,0.34127,9.798
+0.8,Can someone else collect my parcel?,none,none,below_threshold,0.50756,9.962
+0.8,Do you deliver on Sundays?,none,none,below_threshold,0.49671,9.669
+0.8,Can I pay extra for same-day delivery?,none,none,below_threshold,0.60018,10.099
+0.8,"Mujhe express shipping chahiye, kaise select karu?",none,none,below_threshold,0.46248,10.146
+0.8,Can you deliver to a post office box?,none,none,below_threshold,0.58013,10.425
+0.8,Where can I change my billing address?,none,none,below_threshold,0.5485,10.093
+0.8,Can I cancel only one item in a bundle?,none,none,below_threshold,0.49661,10.193
+0.8,Which credit cards do you accept?,none,none,below_threshold,0.45836,10.03
+0.8,Kya EMI available hai?,none,none,below_threshold,0.30823,9.485
+0.8,My UPI payment was deducted twice. How do I dispute it?,none,none,below_threshold,0.67655,10.683
+0.8,How do I add a GST number to my invoice?,none,none,below_threshold,0.37556,10.916
+0.8,Can you include a handwritten gift message?,none,none,below_threshold,0.47064,10.063
+0.8,Can I hide the price on a gift receipt?,none,none,below_threshold,0.51639,10.773
+0.8,"Mera coupon expire ho gaya, renew hoga?",none,none,below_threshold,0.50381,10.387
+0.8,Can you apply yesterday's sale price today?,none,none,below_threshold,0.42417,10.17
+0.8,How do I change my registered email address?,none,none,below_threshold,0.5345,10.198
+0.8,"Mera OTP nahi aaya, kya karu?",none,none,below_threshold,0.16991,9.94
+0.8,How do I sign out of all devices?,none,none,below_threshold,0.40762,10.089
+0.8,Can I opt out of SMS alerts?,none,none,below_threshold,0.48584,10.345
+0.8,Are the cotton shirts machine washable?,none,none,below_threshold,0.40633,9.969
+0.8,Does this jacket contain wool?,none,none,below_threshold,0.38668,10.142
+0.8,Will you match another store's price?,none,none,below_threshold,0.37779,9.997
+0.8,Can I reserve stock before paying?,none,none,below_threshold,0.53645,9.767
+0.8,Can I exchange a product for another colour?,none,none,below_threshold,0.4433,10.355
+0.8,Does this blender come with a warranty?,none,none,below_threshold,0.33013,10.088
+0.8,Can I buy a replacement blender lid?,none,none,below_threshold,0.29708,10.015
+0.8,Product recall notices kahan milenge?,none,none,below_threshold,0.48117,10.414
+0.8,How do I review a product?,none,none,below_threshold,0.52137,9.697
+0.8,Can other people see my wishlist?,none,none,below_threshold,0.55082,9.869
+0.8,How do I reach support by phone?,none,none,below_threshold,0.40378,10.122
+0.8,Kya store pickup available hai?,none,none,below_threshold,0.50481,9.761
+0.8,Can I pay in US dollars?,none,none,below_threshold,0.49064,9.888
+0.8,When does my gift card expire?,none,none,below_threshold,0.64196,10.238
+0.8,Can gift card credit be transferred to a friend?,none,none,below_threshold,0.46833,10.1
+0.8,Can I merge two customer accounts?,none,none,below_threshold,0.44552,9.873
+0.8,Do you offer a student discount?,none,none,below_threshold,0.53724,9.88
+0.85,When should I see the refund in my bank account?,refund_time,none,below_threshold,0.80611,11.194
+0.85,Refund kab milega mere account mein?,refund_time,none,below_threshold,0.39278,10.955
+0.85,What is the deadline for returning something I bought?,return_window,none,below_threshold,0.74306,10.017
+0.85,Delivery ke kitne din tak return kar sakta hoon?,return_window,none,below_threshold,0.55369,10.046
+0.85,Where on the website can I start a return?,start_return,none,below_threshold,0.7302,9.792
+0.85,Online return request kaise daalun?,start_return,none,below_threshold,0.82859,9.806
+0.85,Where can I check my package's progress?,track_order,none,below_threshold,0.39321,9.912
+0.85,Mera parcel kaise track karu?,track_order,none,below_threshold,0.60661,9.485
+0.85,Can I call off a purchase that hasn't shipped yet?,cancel_order,none,below_threshold,0.56169,11.074
+0.85,Dispatch se pehle order cancel kaise karun?,cancel_order,none,below_threshold,0.73689,10.836
+0.85,What are the shipping charges for standard orders?,delivery_fee,none,below_threshold,0.71268,10.528
+0.85,Standard delivery ka charge kitna hai?,delivery_fee,none,below_threshold,0.7554,10.284
+0.85,What's the usual transit time with standard shipping?,delivery_time,none,below_threshold,0.5365,10.244
+0.85,Normal shipping mein kitne din lagte hain?,delivery_time,none,below_threshold,0.48876,10.223
+0.85,Is there a way to check whether my postcode is covered?,service_area,none,below_threshold,0.58677,11.267
+0.85,Mere pincode pe delivery hogi kaise pata chalega?,service_area,none,below_threshold,0.57843,10.482
+0.85,I just ordered. Where can I update the delivery address?,change_address,none,below_threshold,0.67735,10.883
+0.85,"Order kar diya, ab shipping address change kaise karu?",change_address,none,below_threshold,0.66386,10.588
+0.85,Can I pay cash when my package arrives?,cod,none,below_threshold,0.64691,10.036
+0.85,Parcel aane par cash payment chalega kya?,cod,none,below_threshold,0.61958,10.2
+0.85,Do you accept payments through UPI apps?,upi,none,below_threshold,0.79291,10.349
+0.85,UPI se payment kar sakti hoon?,upi,none,below_threshold,0.72764,10.041
+0.85,How can I get a PDF bill for my purchase?,invoice,none,below_threshold,0.3482,10.361
+0.85,Order ka invoice kahan se download karu?,invoice,none,below_threshold,0.65527,10.363
+0.85,Can you wrap a purchase as a present?,gift_wrap,none,below_threshold,0.64045,10.252
+0.85,Gift packing ka option hai kya?,gift_wrap,none,below_threshold,0.49997,10.091
+0.85,Where do I type my promo code?,apply_coupon,none,below_threshold,0.42233,10.126
+0.85,Discount coupon code kidhar daalu?,apply_coupon,none,below_threshold,0.37489,9.977
+0.85,Is combining multiple promo codes allowed?,stack_coupons,none,below_threshold,0.43253,10.137
+0.85,Ek hi order pe do coupons laga sakta hoon?,stack_coupons,none,below_threshold,0.6854,10.612
+0.85,I forgot my login password. How do I set a new one?,reset_password,none,below_threshold,0.83168,10.431
+0.85,"Password bhool gaya, reset kaise karu?",reset_password,none,below_threshold,0.73583,10.243
+0.85,Where can I permanently close my customer account?,delete_account,none,below_threshold,0.62472,10.039
+0.85,"Mujhe apna account permanently delete karna hai, kaise?",delete_account,none,below_threshold,0.61207,10.62
+0.85,How can I stop receiving promotional newsletters?,unsubscribe,none,below_threshold,0.67433,9.996
+0.85,Promotional emails band kaise karu?,unsubscribe,none,below_threshold,0.42524,9.961
+0.85,Where are the garment measurements listed?,size_chart,none,below_threshold,0.77689,10.231
+0.85,Kapdon ka size chart kidhar milega?,size_chart,none,below_threshold,0.32299,10.017
+0.85,Can I sign up for an alert when a product becomes available again?,restock_alert,none,below_threshold,0.55516,10.529
+0.85,Stock wapas aane pe notification kaise milega?,restock_alert,none,below_threshold,0.48496,10.534
+0.85,Can I swap a shirt I bought for a larger size?,exchange_size,none,below_threshold,0.68389,10.525
+0.85,"Shirt ka size chhota hai, size exchange kaise hoga?",exchange_size,none,below_threshold,0.41275,10.336
+0.85,My purchase arrived broken. How do I report it?,damaged_item,none,below_threshold,0.57116,10.411
+0.85,"Product damaged aaya hai, complaint kaise karu?",damaged_item,none,below_threshold,0.55438,10.175
+0.85,The box arrived but one product wasn't inside. What do I do?,missing_item,none,below_threshold,0.70704,10.894
+0.85,"Box mein ek item missing hai, kya karun?",missing_item,none,below_threshold,0.4991,10.221
+0.85,You sent a different product from the one I ordered. How can I fix this?,wrong_item,none,below_threshold,0.61978,10.947
+0.85,"Galat product deliver hua hai, ab kya karu?",wrong_item,none,below_threshold,0.25981,10.177
+0.85,How do I package an item for the return courier?,pickup_packing,none,below_threshold,0.58857,10.572
+0.85,Return pickup ke liye product kaise pack karu?,pickup_packing,none,below_threshold,0.67538,10.377
+0.85,Where do I click to keep an item in my favorites?,wishlist,none,below_threshold,0.58669,10.537
+0.85,Wishlist mein product save kaise karte hain?,wishlist,none,below_threshold,0.49237,10.022
+0.85,At what times is your help team available?,support_hours,none,below_threshold,0.51105,10.493
+0.85,Customer support kitne baje tak khula hai?,support_hours,none,below_threshold,0.52569,10.122
+0.85,Can you deliver purchases overseas?,international,none,below_threshold,0.59796,10.023
+0.85,India ke bahar shipping karte ho?,international,none,below_threshold,0.61229,9.931
+0.85,Where can I see how much credit remains on my gift card?,gift_card_balance,none,below_threshold,0.76344,10.342
+0.85,Gift card mein kitna balance bacha hai kaise dekhu?,gift_card_balance,none,below_threshold,0.46832,10.626
+0.85,Do I need to register before buying something?,guest_checkout,none,below_threshold,0.41137,10.32
+0.85,Bina account banaye checkout ho sakta hai?,guest_checkout,none,below_threshold,0.66179,9.956
+0.85,Will the refund go to my card or my wallet?,none,none,below_threshold,0.71998,10.584
+0.85,COD refund ke liye bank details kahan du?,none,none,below_threshold,0.5982,10.129
+0.85,Can I reschedule my return pickup?,none,none,below_threshold,0.72095,10.198
+0.85,Are earrings eligible for returns?,none,none,below_threshold,0.34127,9.875
+0.85,Can someone else collect my parcel?,none,none,below_threshold,0.50756,9.783
+0.85,Do you deliver on Sundays?,none,none,below_threshold,0.49671,9.945
+0.85,Can I pay extra for same-day delivery?,none,none,below_threshold,0.60018,9.983
+0.85,"Mujhe express shipping chahiye, kaise select karu?",none,none,below_threshold,0.46248,10.057
+0.85,Can you deliver to a post office box?,none,none,below_threshold,0.58013,10.485
+0.85,Where can I change my billing address?,none,none,below_threshold,0.5485,9.98
+0.85,Can I cancel only one item in a bundle?,none,none,below_threshold,0.49661,10.29
+0.85,Which credit cards do you accept?,none,none,below_threshold,0.45836,9.939
+0.85,Kya EMI available hai?,none,none,below_threshold,0.30823,9.537
+0.85,My UPI payment was deducted twice. How do I dispute it?,none,none,below_threshold,0.67655,10.662
+0.85,How do I add a GST number to my invoice?,none,none,below_threshold,0.37556,10.879
+0.85,Can you include a handwritten gift message?,none,none,below_threshold,0.47064,9.984
+0.85,Can I hide the price on a gift receipt?,none,none,below_threshold,0.51639,10.769
+0.85,"Mera coupon expire ho gaya, renew hoga?",none,none,below_threshold,0.50381,10.318
+0.85,Can you apply yesterday's sale price today?,none,none,below_threshold,0.42417,10.227
+0.85,How do I change my registered email address?,none,none,below_threshold,0.5345,10.031
+0.85,"Mera OTP nahi aaya, kya karu?",none,none,below_threshold,0.16991,9.974
+0.85,How do I sign out of all devices?,none,none,below_threshold,0.40762,10.209
+0.85,Can I opt out of SMS alerts?,none,none,below_threshold,0.48584,10.004
+0.85,Are the cotton shirts machine washable?,none,none,below_threshold,0.40633,10.224
+0.85,Does this jacket contain wool?,none,none,below_threshold,0.38668,9.89
+0.85,Will you match another store's price?,none,none,below_threshold,0.37779,10.093
+0.85,Can I reserve stock before paying?,none,none,below_threshold,0.53645,9.993
+0.85,Can I exchange a product for another colour?,none,none,below_threshold,0.4433,10.04
+0.85,Does this blender come with a warranty?,none,none,below_threshold,0.33013,10.048
+0.85,Can I buy a replacement blender lid?,none,none,below_threshold,0.29708,10.408
+0.85,Product recall notices kahan milenge?,none,none,below_threshold,0.48117,10.043
+0.85,How do I review a product?,none,none,below_threshold,0.52137,9.662
+0.85,Can other people see my wishlist?,none,none,below_threshold,0.55082,10.078
+0.85,How do I reach support by phone?,none,none,below_threshold,0.40378,9.851
+0.85,Kya store pickup available hai?,none,none,below_threshold,0.50481,9.929
+0.85,Can I pay in US dollars?,none,none,below_threshold,0.49064,9.679
+0.85,When does my gift card expire?,none,none,below_threshold,0.64196,10.399
+0.85,Can gift card credit be transferred to a friend?,none,none,below_threshold,0.46833,10.185
+0.85,Can I merge two customer accounts?,none,none,below_threshold,0.44552,10.055
+0.85,Do you offer a student discount?,none,none,below_threshold,0.53724,10.025
+0.9,When should I see the refund in my bank account?,refund_time,none,below_threshold,0.80611,10.397
+0.9,Refund kab milega mere account mein?,refund_time,none,below_threshold,0.39278,10.411
+0.9,What is the deadline for returning something I bought?,return_window,none,below_threshold,0.74306,10.32
+0.9,Delivery ke kitne din tak return kar sakta hoon?,return_window,none,below_threshold,0.55369,10.251
+0.9,Where on the website can I start a return?,start_return,none,below_threshold,0.7302,9.516
+0.9,Online return request kaise daalun?,start_return,none,below_threshold,0.82859,9.483
+0.9,Where can I check my package's progress?,track_order,none,below_threshold,0.39321,9.774
+0.9,Mera parcel kaise track karu?,track_order,none,below_threshold,0.60661,9.429
+0.9,Can I call off a purchase that hasn't shipped yet?,cancel_order,none,below_threshold,0.56169,10.2
+0.9,Dispatch se pehle order cancel kaise karun?,cancel_order,none,below_threshold,0.73689,10.841
+0.9,What are the shipping charges for standard orders?,delivery_fee,none,below_threshold,0.71268,10.436
+0.9,Standard delivery ka charge kitna hai?,delivery_fee,none,below_threshold,0.7554,10.282
+0.9,What's the usual transit time with standard shipping?,delivery_time,none,below_threshold,0.5365,10.534
+0.9,Normal shipping mein kitne din lagte hain?,delivery_time,none,below_threshold,0.48876,10.435
+0.9,Is there a way to check whether my postcode is covered?,service_area,none,below_threshold,0.58677,11.081
+0.9,Mere pincode pe delivery hogi kaise pata chalega?,service_area,none,below_threshold,0.57843,11.186
+0.9,I just ordered. Where can I update the delivery address?,change_address,none,below_threshold,0.67735,10.717
+0.9,"Order kar diya, ab shipping address change kaise karu?",change_address,none,below_threshold,0.66386,10.531
+0.9,Can I pay cash when my package arrives?,cod,none,below_threshold,0.64691,10.098
+0.9,Parcel aane par cash payment chalega kya?,cod,none,below_threshold,0.61958,10.524
+0.9,Do you accept payments through UPI apps?,upi,none,below_threshold,0.79291,10.056
+0.9,UPI se payment kar sakti hoon?,upi,none,below_threshold,0.72764,10.157
+0.9,How can I get a PDF bill for my purchase?,invoice,none,below_threshold,0.3482,10.493
+0.9,Order ka invoice kahan se download karu?,invoice,none,below_threshold,0.65527,10.183
+0.9,Can you wrap a purchase as a present?,gift_wrap,none,below_threshold,0.64045,10.305
+0.9,Gift packing ka option hai kya?,gift_wrap,none,below_threshold,0.49997,9.936
+0.9,Where do I type my promo code?,apply_coupon,none,below_threshold,0.42233,10.189
+0.9,Discount coupon code kidhar daalu?,apply_coupon,none,below_threshold,0.37489,10.072
+0.9,Is combining multiple promo codes allowed?,stack_coupons,none,below_threshold,0.43253,10.063
+0.9,Ek hi order pe do coupons laga sakta hoon?,stack_coupons,none,below_threshold,0.6854,10.774
+0.9,I forgot my login password. How do I set a new one?,reset_password,none,below_threshold,0.83168,10.498
+0.9,"Password bhool gaya, reset kaise karu?",reset_password,none,below_threshold,0.73583,10.334
+0.9,Where can I permanently close my customer account?,delete_account,none,below_threshold,0.62472,10.3
+0.9,"Mujhe apna account permanently delete karna hai, kaise?",delete_account,none,below_threshold,0.61207,10.36
+0.9,How can I stop receiving promotional newsletters?,unsubscribe,none,below_threshold,0.67433,10.283
+0.9,Promotional emails band kaise karu?,unsubscribe,none,below_threshold,0.42524,9.903
+0.9,Where are the garment measurements listed?,size_chart,none,below_threshold,0.77689,10.304
+0.9,Kapdon ka size chart kidhar milega?,size_chart,none,below_threshold,0.32299,10.416
+0.9,Can I sign up for an alert when a product becomes available again?,restock_alert,none,below_threshold,0.55516,10.691
+0.9,Stock wapas aane pe notification kaise milega?,restock_alert,none,below_threshold,0.48496,10.446
+0.9,Can I swap a shirt I bought for a larger size?,exchange_size,none,below_threshold,0.68389,10.608
+0.9,"Shirt ka size chhota hai, size exchange kaise hoga?",exchange_size,none,below_threshold,0.41275,10.612
+0.9,My purchase arrived broken. How do I report it?,damaged_item,none,below_threshold,0.57116,10.275
+0.9,"Product damaged aaya hai, complaint kaise karu?",damaged_item,none,below_threshold,0.55438,10.4
+0.9,The box arrived but one product wasn't inside. What do I do?,missing_item,none,below_threshold,0.70704,10.987
+0.9,"Box mein ek item missing hai, kya karun?",missing_item,none,below_threshold,0.4991,10.289
+0.9,You sent a different product from the one I ordered. How can I fix this?,wrong_item,none,below_threshold,0.61978,11.086
+0.9,"Galat product deliver hua hai, ab kya karu?",wrong_item,none,below_threshold,0.25981,10.333
+0.9,How do I package an item for the return courier?,pickup_packing,none,below_threshold,0.58857,10.619
+0.9,Return pickup ke liye product kaise pack karu?,pickup_packing,none,below_threshold,0.67538,10.351
+0.9,Where do I click to keep an item in my favorites?,wishlist,none,below_threshold,0.58669,10.825
+0.9,Wishlist mein product save kaise karte hain?,wishlist,none,below_threshold,0.49237,10.555
+0.9,At what times is your help team available?,support_hours,none,below_threshold,0.51105,10.106
+0.9,Customer support kitne baje tak khula hai?,support_hours,none,below_threshold,0.52569,10.287
+0.9,Can you deliver purchases overseas?,international,none,below_threshold,0.59796,10.509
+0.9,India ke bahar shipping karte ho?,international,none,below_threshold,0.61229,9.715
+0.9,Where can I see how much credit remains on my gift card?,gift_card_balance,none,below_threshold,0.76344,10.457
+0.9,Gift card mein kitna balance bacha hai kaise dekhu?,gift_card_balance,none,below_threshold,0.46832,11.29
+0.9,Do I need to register before buying something?,guest_checkout,none,below_threshold,0.41137,9.683
+0.9,Bina account banaye checkout ho sakta hai?,guest_checkout,none,below_threshold,0.66179,10.265
+0.9,Will the refund go to my card or my wallet?,none,none,below_threshold,0.71998,12.558
+0.9,COD refund ke liye bank details kahan du?,none,none,below_threshold,0.5982,11.935
+0.9,Can I reschedule my return pickup?,none,none,below_threshold,0.72095,11.659
+0.9,Are earrings eligible for returns?,none,none,below_threshold,0.34127,10.641
+0.9,Can someone else collect my parcel?,none,none,below_threshold,0.50756,12.202
+0.9,Do you deliver on Sundays?,none,none,below_threshold,0.49671,11.024
+0.9,Can I pay extra for same-day delivery?,none,none,below_threshold,0.60018,10.678
+0.9,"Mujhe express shipping chahiye, kaise select karu?",none,none,below_threshold,0.46248,12.336
+0.9,Can you deliver to a post office box?,none,none,below_threshold,0.58013,17.016
+0.9,Where can I change my billing address?,none,none,below_threshold,0.5485,11.686
+0.9,Can I cancel only one item in a bundle?,none,none,below_threshold,0.49661,14.898
+0.9,Which credit cards do you accept?,none,none,below_threshold,0.45836,11.077
+0.9,Kya EMI available hai?,none,none,below_threshold,0.30823,11.173
+0.9,My UPI payment was deducted twice. How do I dispute it?,none,none,below_threshold,0.67655,12.035
+0.9,How do I add a GST number to my invoice?,none,none,below_threshold,0.37556,11.193
+0.9,Can you include a handwritten gift message?,none,none,below_threshold,0.47064,10.952
+0.9,Can I hide the price on a gift receipt?,none,none,below_threshold,0.51639,10.881
+0.9,"Mera coupon expire ho gaya, renew hoga?",none,none,below_threshold,0.50381,10.505
+0.9,Can you apply yesterday's sale price today?,none,none,below_threshold,0.42417,10.018
+0.9,How do I change my registered email address?,none,none,below_threshold,0.5345,10.146
+0.9,"Mera OTP nahi aaya, kya karu?",none,none,below_threshold,0.16991,10.548
+0.9,How do I sign out of all devices?,none,none,below_threshold,0.40762,10.317
+0.9,Can I opt out of SMS alerts?,none,none,below_threshold,0.48584,10.146
+0.9,Are the cotton shirts machine washable?,none,none,below_threshold,0.40633,10.225
+0.9,Does this jacket contain wool?,none,none,below_threshold,0.38668,9.959
+0.9,Will you match another store's price?,none,none,below_threshold,0.37779,10.143
+0.9,Can I reserve stock before paying?,none,none,below_threshold,0.53645,9.611
+0.9,Can I exchange a product for another colour?,none,none,below_threshold,0.4433,10.016
+0.9,Does this blender come with a warranty?,none,none,below_threshold,0.33013,10.085
+0.9,Can I buy a replacement blender lid?,none,none,below_threshold,0.29708,9.889
+0.9,Product recall notices kahan milenge?,none,none,below_threshold,0.48117,9.854
+0.9,How do I review a product?,none,none,below_threshold,0.52137,9.416
+0.9,Can other people see my wishlist?,none,none,below_threshold,0.55082,9.651
+0.9,How do I reach support by phone?,none,none,below_threshold,0.40378,9.748
+0.9,Kya store pickup available hai?,none,none,below_threshold,0.50481,9.575
+0.9,Can I pay in US dollars?,none,none,below_threshold,0.49064,9.342
+0.9,When does my gift card expire?,none,none,below_threshold,0.64196,9.707
+0.9,Can gift card credit be transferred to a friend?,none,none,below_threshold,0.46833,10.128
+0.9,Can I merge two customer accounts?,none,none,below_threshold,0.44552,9.95
+0.9,Do you offer a student discount?,none,none,below_threshold,0.53724,9.835
+0.95,When should I see the refund in my bank account?,refund_time,none,below_threshold,0.80611,10.834
+0.95,Refund kab milega mere account mein?,refund_time,none,below_threshold,0.39278,10.424
+0.95,What is the deadline for returning something I bought?,return_window,none,below_threshold,0.74306,10.156
+0.95,Delivery ke kitne din tak return kar sakta hoon?,return_window,none,below_threshold,0.55369,10.63
+0.95,Where on the website can I start a return?,start_return,none,below_threshold,0.7302,10.002
+0.95,Online return request kaise daalun?,start_return,none,below_threshold,0.82859,9.671
+0.95,Where can I check my package's progress?,track_order,none,below_threshold,0.39321,9.985
+0.95,Mera parcel kaise track karu?,track_order,none,below_threshold,0.60661,9.273
+0.95,Can I call off a purchase that hasn't shipped yet?,cancel_order,none,below_threshold,0.56169,10.566
+0.95,Dispatch se pehle order cancel kaise karun?,cancel_order,none,below_threshold,0.73689,10.327
+0.95,What are the shipping charges for standard orders?,delivery_fee,none,below_threshold,0.71268,9.802
+0.95,Standard delivery ka charge kitna hai?,delivery_fee,none,below_threshold,0.7554,9.719
+0.95,What's the usual transit time with standard shipping?,delivery_time,none,below_threshold,0.5365,9.86
+0.95,Normal shipping mein kitne din lagte hain?,delivery_time,none,below_threshold,0.48876,10.806
+0.95,Is there a way to check whether my postcode is covered?,service_area,none,below_threshold,0.58677,10.692
+0.95,Mere pincode pe delivery hogi kaise pata chalega?,service_area,none,below_threshold,0.57843,10.597
+0.95,I just ordered. Where can I update the delivery address?,change_address,none,below_threshold,0.67735,10.759
+0.95,"Order kar diya, ab shipping address change kaise karu?",change_address,none,below_threshold,0.66386,10.704
+0.95,Can I pay cash when my package arrives?,cod,none,below_threshold,0.64691,10.898
+0.95,Parcel aane par cash payment chalega kya?,cod,none,below_threshold,0.61958,17.179
+0.95,Do you accept payments through UPI apps?,upi,none,below_threshold,0.79291,10.667
+0.95,UPI se payment kar sakti hoon?,upi,none,below_threshold,0.72764,10.139
+0.95,How can I get a PDF bill for my purchase?,invoice,none,below_threshold,0.3482,10.419
+0.95,Order ka invoice kahan se download karu?,invoice,none,below_threshold,0.65527,10.405
+0.95,Can you wrap a purchase as a present?,gift_wrap,none,below_threshold,0.64045,9.94
+0.95,Gift packing ka option hai kya?,gift_wrap,none,below_threshold,0.49997,9.813
+0.95,Where do I type my promo code?,apply_coupon,none,below_threshold,0.42233,9.793
+0.95,Discount coupon code kidhar daalu?,apply_coupon,none,below_threshold,0.37489,9.706
+0.95,Is combining multiple promo codes allowed?,stack_coupons,none,below_threshold,0.43253,9.883
+0.95,Ek hi order pe do coupons laga sakta hoon?,stack_coupons,none,below_threshold,0.6854,10.334
+0.95,I forgot my login password. How do I set a new one?,reset_password,none,below_threshold,0.83168,10.416
+0.95,"Password bhool gaya, reset kaise karu?",reset_password,none,below_threshold,0.73583,10.158
+0.95,Where can I permanently close my customer account?,delete_account,none,below_threshold,0.62472,10.002
+0.95,"Mujhe apna account permanently delete karna hai, kaise?",delete_account,none,below_threshold,0.61207,10.531
+0.95,How can I stop receiving promotional newsletters?,unsubscribe,none,below_threshold,0.67433,10.41
+0.95,Promotional emails band kaise karu?,unsubscribe,none,below_threshold,0.42524,10.496
+0.95,Where are the garment measurements listed?,size_chart,none,below_threshold,0.77689,10.862
+0.95,Kapdon ka size chart kidhar milega?,size_chart,none,below_threshold,0.32299,10.817
+0.95,Can I sign up for an alert when a product becomes available again?,restock_alert,none,below_threshold,0.55516,10.903
+0.95,Stock wapas aane pe notification kaise milega?,restock_alert,none,below_threshold,0.48496,10.515
+0.95,Can I swap a shirt I bought for a larger size?,exchange_size,none,below_threshold,0.68389,10.663
+0.95,"Shirt ka size chhota hai, size exchange kaise hoga?",exchange_size,none,below_threshold,0.41275,10.335
+0.95,My purchase arrived broken. How do I report it?,damaged_item,none,below_threshold,0.57116,10.529
+0.95,"Product damaged aaya hai, complaint kaise karu?",damaged_item,none,below_threshold,0.55438,10.253
+0.95,The box arrived but one product wasn't inside. What do I do?,missing_item,none,below_threshold,0.70704,10.786
+0.95,"Box mein ek item missing hai, kya karun?",missing_item,none,below_threshold,0.4991,10.283
+0.95,You sent a different product from the one I ordered. How can I fix this?,wrong_item,none,below_threshold,0.61978,10.76
+0.95,"Galat product deliver hua hai, ab kya karu?",wrong_item,none,below_threshold,0.25981,10.1
+0.95,How do I package an item for the return courier?,pickup_packing,none,below_threshold,0.58857,10.166
+0.95,Return pickup ke liye product kaise pack karu?,pickup_packing,none,below_threshold,0.67538,10.193
+0.95,Where do I click to keep an item in my favorites?,wishlist,none,below_threshold,0.58669,10.623
+0.95,Wishlist mein product save kaise karte hain?,wishlist,none,below_threshold,0.49237,9.814
+0.95,At what times is your help team available?,support_hours,none,below_threshold,0.51105,9.989
+0.95,Customer support kitne baje tak khula hai?,support_hours,none,below_threshold,0.52569,10.018
+0.95,Can you deliver purchases overseas?,international,none,below_threshold,0.59796,9.782
+0.95,India ke bahar shipping karte ho?,international,none,below_threshold,0.61229,9.544
+0.95,Where can I see how much credit remains on my gift card?,gift_card_balance,none,below_threshold,0.76344,10.077
+0.95,Gift card mein kitna balance bacha hai kaise dekhu?,gift_card_balance,none,below_threshold,0.46832,10.447
+0.95,Do I need to register before buying something?,guest_checkout,none,below_threshold,0.41137,9.792
+0.95,Bina account banaye checkout ho sakta hai?,guest_checkout,none,below_threshold,0.66179,9.924
+0.95,Will the refund go to my card or my wallet?,none,none,below_threshold,0.71998,10.45
+0.95,COD refund ke liye bank details kahan du?,none,none,below_threshold,0.5982,10.016
+0.95,Can I reschedule my return pickup?,none,none,below_threshold,0.72095,10.454
+0.95,Are earrings eligible for returns?,none,none,below_threshold,0.34127,9.793
+0.95,Can someone else collect my parcel?,none,none,below_threshold,0.50756,9.646
+0.95,Do you deliver on Sundays?,none,none,below_threshold,0.49671,9.662
+0.95,Can I pay extra for same-day delivery?,none,none,below_threshold,0.60018,10.334
+0.95,"Mujhe express shipping chahiye, kaise select karu?",none,none,below_threshold,0.46248,10.049
+0.95,Can you deliver to a post office box?,none,none,below_threshold,0.58013,10.001
+0.95,Where can I change my billing address?,none,none,below_threshold,0.5485,10.052
+0.95,Can I cancel only one item in a bundle?,none,none,below_threshold,0.49661,10.142
+0.95,Which credit cards do you accept?,none,none,below_threshold,0.45836,9.557
+0.95,Kya EMI available hai?,none,none,below_threshold,0.30823,9.307
+0.95,My UPI payment was deducted twice. How do I dispute it?,none,none,below_threshold,0.67655,10.556
+0.95,How do I add a GST number to my invoice?,none,none,below_threshold,0.37556,10.616
+0.95,Can you include a handwritten gift message?,none,none,below_threshold,0.47064,10.048
+0.95,Can I hide the price on a gift receipt?,none,none,below_threshold,0.51639,10.416
+0.95,"Mera coupon expire ho gaya, renew hoga?",none,none,below_threshold,0.50381,10.177
+0.95,Can you apply yesterday's sale price today?,none,none,below_threshold,0.42417,9.83
+0.95,How do I change my registered email address?,none,none,below_threshold,0.5345,9.84
+0.95,"Mera OTP nahi aaya, kya karu?",none,none,below_threshold,0.16991,9.92
+0.95,How do I sign out of all devices?,none,none,below_threshold,0.40762,9.931
+0.95,Can I opt out of SMS alerts?,none,none,below_threshold,0.48584,10.006
+0.95,Are the cotton shirts machine washable?,none,none,below_threshold,0.40633,9.838
+0.95,Does this jacket contain wool?,none,none,below_threshold,0.38668,10.026
+0.95,Will you match another store's price?,none,none,below_threshold,0.37779,10.168
+0.95,Can I reserve stock before paying?,none,none,below_threshold,0.53645,9.544
+0.95,Can I exchange a product for another colour?,none,none,below_threshold,0.4433,9.949
+0.95,Does this blender come with a warranty?,none,none,below_threshold,0.33013,9.905
+0.95,Can I buy a replacement blender lid?,none,none,below_threshold,0.29708,9.989
+0.95,Product recall notices kahan milenge?,none,none,below_threshold,0.48117,10.186
+0.95,How do I review a product?,none,none,below_threshold,0.52137,9.696
+0.95,Can other people see my wishlist?,none,none,below_threshold,0.55082,9.75
+0.95,How do I reach support by phone?,none,none,below_threshold,0.40378,9.652
+0.95,Kya store pickup available hai?,none,none,below_threshold,0.50481,9.633
+0.95,Can I pay in US dollars?,none,none,below_threshold,0.49064,9.655
+0.95,When does my gift card expire?,none,none,below_threshold,0.64196,9.792
+0.95,Can gift card credit be transferred to a friend?,none,none,below_threshold,0.46833,10.272
+0.95,Can I merge two customer accounts?,none,none,below_threshold,0.44552,9.839
+0.95,Do you offer a student discount?,none,none,below_threshold,0.53724,9.503

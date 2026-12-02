@@ -1,0 +1,101 @@
+question,expected
+When should I see the refund in my bank account?,refund_time
+Refund kab milega mere account mein?,refund_time
+What is the deadline for returning something I bought?,return_window
+Delivery ke kitne din tak return kar sakta hoon?,return_window
+Where on the website can I start a return?,start_return
+Online return request kaise daalun?,start_return
+Where can I check my package's progress?,track_order
+Mera parcel kaise track karu?,track_order
+Can I call off a purchase that hasn't shipped yet?,cancel_order
+Dispatch se pehle order cancel kaise karun?,cancel_order
+What are the shipping charges for standard orders?,delivery_fee
+Standard delivery ka charge kitna hai?,delivery_fee
+What's the usual transit time with standard shipping?,delivery_time
+Normal shipping mein kitne din lagte hain?,delivery_time
+Is there a way to check whether my postcode is covered?,service_area
+Mere pincode pe delivery hogi kaise pata chalega?,service_area
+I just ordered. Where can I update the delivery address?,change_address
+"Order kar diya, ab shipping address change kaise karu?",change_address
+Can I pay cash when my package arrives?,cod
+Parcel aane par cash payment chalega kya?,cod
+Do you accept payments through UPI apps?,upi
+UPI se payment kar sakti hoon?,upi
+How can I get a PDF bill for my purchase?,invoice
+Order ka invoice kahan se download karu?,invoice
+Can you wrap a purchase as a present?,gift_wrap
+Gift packing ka option hai kya?,gift_wrap
+Where do I type my promo code?,apply_coupon
+Discount coupon code kidhar daalu?,apply_coupon
+Is combining multiple promo codes allowed?,stack_coupons
+Ek hi order pe do coupons laga sakta hoon?,stack_coupons
+I forgot my login password. How do I set a new one?,reset_password
+"Password bhool gaya, reset kaise karu?",reset_password
+Where can I permanently close my customer account?,delete_account
+"Mujhe apna account permanently delete karna hai, kaise?",delete_account
+How can I stop receiving promotional newsletters?,unsubscribe
+Promotional emails band kaise karu?,unsubscribe
+Where are the garment measurements listed?,size_chart
+Kapdon ka size chart kidhar milega?,size_chart
+Can I sign up for an alert when a product becomes available again?,restock_alert
+Stock wapas aane pe notification kaise milega?,restock_alert
+Can I swap a shirt I bought for a larger size?,exchange_size
+"Shirt ka size chhota hai, size exchange kaise hoga?",exchange_size
+My purchase arrived broken. How do I report it?,damaged_item
+"Product damaged aaya hai, complaint kaise karu?",damaged_item
+The box arrived but one product wasn't inside. What do I do?,missing_item
+"Box mein ek item missing hai, kya karun?",missing_item
+You sent a different product from the one I ordered. How can I fix this?,wrong_item
+"Galat product deliver hua hai, ab kya karu?",wrong_item
+How do I package an item for the return courier?,pickup_packing
+Return pickup ke liye product kaise pack karu?,pickup_packing
+Where do I click to keep an item in my favorites?,wishlist
+Wishlist mein product save kaise karte hain?,wishlist
+At what times is your help team available?,support_hours
+Customer support kitne baje tak khula hai?,support_hours
+Can you deliver purchases overseas?,international
+India ke bahar shipping karte ho?,international
+Where can I see how much credit remains on my gift card?,gift_card_balance
+Gift card mein kitna balance bacha hai kaise dekhu?,gift_card_balance
+Do I need to register before buying something?,guest_checkout
+Bina account banaye checkout ho sakta hai?,guest_checkout
+Will the refund go to my card or my wallet?,none
+COD refund ke liye bank details kahan du?,none
+Can I reschedule my return pickup?,none
+Are earrings eligible for returns?,none
+Can someone else collect my parcel?,none
+Do you deliver on Sundays?,none
+Can I pay extra for same-day delivery?,none
+"Mujhe express shipping chahiye, kaise select karu?",none
+Can you deliver to a post office box?,none
+Where can I change my billing address?,none
+Can I cancel only one item in a bundle?,none
+Which credit cards do you accept?,none
+Kya EMI available hai?,none
+My UPI payment was deducted twice. How do I dispute it?,none
+How do I add a GST number to my invoice?,none
+Can you include a handwritten gift message?,none
+Can I hide the price on a gift receipt?,none
+"Mera coupon expire ho gaya, renew hoga?",none
+Can you apply yesterday's sale price today?,none
+How do I change my registered email address?,none
+"Mera OTP nahi aaya, kya karu?",none
+How do I sign out of all devices?,none
+Can I opt out of SMS alerts?,none
+Are the cotton shirts machine washable?,none
+Does this jacket contain wool?,none
+Will you match another store's price?,none
+Can I reserve stock before paying?,none
+Can I exchange a product for another colour?,none
+Does this blender come with a warranty?,none
+Can I buy a replacement blender lid?,none
+Product recall notices kahan milenge?,none
+How do I review a product?,none
+Can other people see my wishlist?,none
+How do I reach support by phone?,none
+Kya store pickup available hai?,none
+Can I pay in US dollars?,none
+When does my gift card expire?,none
+Can gift card credit be transferred to a friend?,none
+Can I merge two customer accounts?,none
+Do you offer a student discount?,none

@@ -1,0 +1,2 @@
+sentence-transformers>=5.2,<6
+faiss-cpu>=1.12,<2

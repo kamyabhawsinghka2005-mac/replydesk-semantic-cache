@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Replydesk · Agent workspace</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#20302b;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{background:#17392e;color:#fff;padding:16px max(5vw,22px);display:flex;align-items:center;justify-content:space-between}header strong{font:600 26px Georgia,serif;letter-spacing:-1px}header small{color:#d0e7d8;font-size:14px}.logo{display:inline-grid;place-items:center;width:33px;height:33px;margin-right:10px;border-radius:10px;background:#d7ecab;color:#183b2e;font:italic bold 24px Georgia}main{max-width:1170px;margin:auto;padding:48px 28px}h1{font:normal clamp(38px,5vw,62px)/1.08 Georgia,serif;letter-spacing:-2px;margin:0 0 12px}h2{font-size:21px;letter-spacing:-.6px;margin:0 0 16px}.lead,p{color:#4c6156}.lead{margin:0 0 30px}.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(260px,1fr);gap:22px;align-items:start}.card{background:#fff;border:1px solid #d6dfd7;border-radius:14px;padding:25px;margin-bottom:18px}.side{background:#eaf0e5}textarea{width:100%;resize:vertical;min-height:100px;background:#fafbf9;border:1px solid #aebcaf;padding:14px;border-radius:8px;font:inherit}button{font:inherit;border:1px solid #bcc9bd;border-radius:7px;padding:8px 14px;background:#fff;color:#284438;cursor:pointer}button:hover{border-color:#426e57;background:#f4f8ef}button:disabled{opacity:.6;cursor:wait}.primary{background:#23563e;color:white;border-color:#23563e}.primary:hover{background:#1b4531}.buttons{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.examples{margin:10px 0 17px}.examples button{font-size:14px;padding:4px 10px;border-radius:100px}.metrics{display:flex;gap:20px;flex-wrap:wrap;color:#486151;font:14px/1.6 monospace;border-top:1px solid #dae4d8;padding-top:12px;margin:16px 0}.answer{font:normal 25px/1.4 Georgia,serif;color:#20382c}.item{display:block;width:100%;border:0;border-top:1px solid #cbd6c8;background:transparent;text-align:left;padding:12px 0;border-radius:0}.item span{display:block;color:#526557;font-size:13px}.state{color:#2d6848;font-weight:bold}.empty{margin-bottom:0}#notice{min-height:1.5em;margin:6px 0;color:#495e50}.eyebrow{font-weight:600;font-size:14px}.foot{font-size:14px;color:#576a60}button:focus-visible,textarea:focus-visible{outline:3px solid #4182a6;outline-offset:2px}[hidden]{display:none!important}@media(max-width:760px){main{padding:32px 16px}.grid{grid-template-columns:1fr}.card{padding:18px}}
+</style>
+<header><strong><span class="logo">r</span>Replydesk</strong><small>Local agent workspace</small></header>
+<main><h1>Review a reply</h1><p class="lead">Get a policy-based suggestion for a customer’s question, then record your decision.</p>
+<div class="grid"><section><form class="card" id="form"><h2><label for="question">Customer question</label></h2>
+<textarea id="question" required maxlength="1000" placeholder="Paste a customer message in English or Hinglish…"></textarea>
+<div class="buttons examples"><span class="eyebrow">Try</span><button type="button" data-q="Where can I download my order invoice?">Invoice</button><button type="button" data-q="Can I choose the colour of the gift wrap?">Gift wrap</button><button type="button" data-q="Refund kab milega mere account mein?">Hinglish refund</button></div>
+<button class="primary" id="ask">Find a reply</button><div role="status" id="notice"></div></form>
+<article class="card" id="result" hidden><h2>Suggested reply</h2><div class="foot" id="original"></div><p class="answer" id="answer"></p><div class="metrics" id="metrics"></div><div class="buttons"><button id="accept" class="primary">Accept reply</button><button id="dismiss">Dismiss</button><span class="state" id="status"></span></div></article></section>
+<aside class="card side"><h2>Recent reviews</h2><div id="history"></div><p class="foot">Decisions are saved on this Mac. Replies stay in the workspace until you share them yourself.</p></aside></div></main>
+<script>
+const el=id=>document.getElementById(id);
+let selected=null,busy=false;
+async function request(path,data){
+ const response=await fetch('/api/'+path,data?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{});
+ const value=await response.json(); if(!response.ok)throw Error(value.error || 'Request failed'); return value;
+}
+function show(row){
+ selected=row;el('result').hidden=false;el('original').textContent=row.question;el('answer').textContent=row.answer;
+ const source=row.decision==='HIT'?'Cache hit':row.tokens_used?'LLM on miss':'No current policy';
+ el('metrics').textContent=source+'  ·  '+(row.reason==='reviewed_refund_phrase'?'Reviewed Hinglish phrase':(row.similarity??'—')+' similarity')+'  ·  '+row.latency_ms+' ms  ·  '+row.tokens_used+' tokens';
+ el('status').textContent=row.status;el('accept').disabled=busy||row.status==='Accepted';el('dismiss').disabled=busy||row.status==='Dismissed';
+}
+async function historyList(){
+ const rows=await request('reviews');el('history').replaceChildren();
+ if(!rows.length)el('history').textContent='Your first review will appear here.';
+ for(const r of rows){const b=document.createElement('button');b.className='item';b.textContent=r.question;const s=document.createElement('span');s.textContent=r.status+' · '+r.decision;b.append(s);b.onclick=()=>{if(!busy)show(r)};el('history').append(b);}
+}
+function report(e){el('notice').textContent=e.message}
+document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{el('question').value=b.dataset.q;el('question').focus()});
+el('form').onsubmit=async e=>{
+ e.preventDefault();if(busy)return;busy=true;el('ask').disabled=true;el('result').hidden=true;el('notice').textContent='Searching local policies. The first request may take a few seconds…';
+ try{const r=await request('ask',{question:el('question').value});busy=false;show(r);el('notice').textContent='';await historyList()}catch(e){report(e)}finally{busy=false;el('ask').disabled=false}
+};
+async function review(status){
+ if(!selected||busy)return;busy=true;el('accept').disabled=el('dismiss').disabled=true;
+ try{await request('review',{id:selected.id,status});selected.status=status;await historyList()}catch(e){report(e)}finally{busy=false;show(selected)}
+}
+el('accept').onclick=()=>review('Accepted');el('dismiss').onclick=()=>review('Dismissed');historyList().catch(report);
+</script></html>

@@ -1,0 +1,4 @@
+question,nearest,similarity,decision,reason
+How do I not track my shipment?,How do I track my shipment?,0.9026,MISS,negation
+Can you not gift wrap my order?,Can you gift wrap my order?,0.921,MISS,negation
+Do you not ship outside India?,Do you ship outside India?,0.9371,MISS,negation
